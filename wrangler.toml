@@ -20,3 +20,6 @@ ALLOW_REGISTRATION = "true"   # "false" = nur der erste Account + Admin-Passwort
 TZ = "Europe/Zurich"          # Zeitzone für Tagesziel und Streak
 PBKDF2_ITERATIONS = "100000"  # Maximum in Workers; auf dem Free-Plan ggf. senken (siehe README)
 # Optional als Secret setzen:  npx wrangler secret put INVITE_CODE
+[observability.logs]
+enabled = false
+invocation_logs = true
