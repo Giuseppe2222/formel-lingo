@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Formel-Lingo</title>
+<link rel="stylesheet" href="/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/vendor/katex/katex.min.js"></script>
+<script defer src="/app.js"></script>
+</head>
+<body>
+<div id="app"></div>
+
+<!-- Lektion -->
+<div class="layer" id="ls" hidden>
+  <div class="lhead"><button class="x" id="lx" aria-label="Lektion beenden">✕</button><div class="bar"><i id="pb"></i></div><div class="hearts" aria-label="Herzen">♥ <span id="hp"></span></div></div>
+  <div class="qbody" id="qb"></div>
+  <div class="fb" id="fb" hidden><div class="in"><h3 id="fh"></h3><div class="ans" id="fa"></div><p id="ft"></p><button class="big" id="next">Weiter</button></div></div>
+</div>
+
+<!-- Spickzettel -->
+<div class="layer" id="sh" hidden>
+  <div class="lhead"><button class="x" id="sx" aria-label="Schliessen">✕</button><h2 id="shT" class="sht"></h2></div>
+  <div class="qbody"><ul class="sheet" id="shL"></ul><button class="big" id="shGo">Dieses Kapitel üben</button></div>
+</div>
+</body>
+</html>

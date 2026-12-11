@@ -1,0 +1,853 @@
+{
+  "format": "formel-lingo/1",
+  "title": "BM Mathe – Formeln",
+  "description": "Die wichtigsten Gesetze und Formeln der BM-Mathematik. Was du falsch hast, kommt später wieder – bis es sitzt.",
+  "units": [
+    {
+      "title": "Potenzen",
+      "symbol": "a^{n}",
+      "exercises": [
+        {
+          "name": "Gleiche Basis multiplizieren",
+          "lhs": "a^{m} \\cdot  a^{n}",
+          "op": "=",
+          "rhs": "a^{m+n}",
+          "distractors": [
+            "a^{m\\cdot n}",
+            "{(2a)}^{m+n}",
+            "a^{m-n}"
+          ],
+          "tip": "Gleiche Basis: Exponenten addieren."
+        },
+        {
+          "name": "Gleiche Basis dividieren",
+          "lhs": "\\dfrac{a^{m}}{a^{n}}",
+          "op": "=",
+          "rhs": "a^{m-n}",
+          "distractors": [
+            "a^{m:n}",
+            "a^{m+n}",
+            "1^{m-n}"
+          ],
+          "tip": "Gleiche Basis: Exponenten subtrahieren."
+        },
+        {
+          "name": "Potenz potenzieren",
+          "lhs": "{(a^{m})}^{n}",
+          "op": "=",
+          "rhs": "a^{m\\cdot n}",
+          "distractors": [
+            "a^{m+n}",
+            "a^{m^{n}}",
+            "a^{m} \\cdot  n"
+          ],
+          "tip": "Klammer hoch: Exponenten multiplizieren."
+        },
+        {
+          "name": "Gleicher Exponent multiplizieren",
+          "lhs": "a^{n} \\cdot  b^{n}",
+          "op": "=",
+          "rhs": "{(a \\cdot  b)}^{n}",
+          "distractors": [
+            "{(a + b)}^{n}",
+            "{(a \\cdot  b)}^{2n}",
+            "a \\cdot  b^{n}"
+          ],
+          "tip": "Gleicher Exponent: Basen multiplizieren."
+        },
+        {
+          "name": "Gleicher Exponent dividieren",
+          "lhs": "\\dfrac{a^{n}}{b^{n}}",
+          "op": "=",
+          "rhs": "{(\\dfrac{a}{b})}^{n}",
+          "distractors": [
+            "{(a - b)}^{n}",
+            "\\dfrac{a}{b^{n}}",
+            "{(\\dfrac{a}{b})}^{2n}"
+          ],
+          "tip": "Gleicher Exponent: Basen dividieren."
+        },
+        {
+          "name": "Exponent null",
+          "lhs": "a^{0}",
+          "op": "=",
+          "rhs": "1",
+          "distractors": [
+            "0",
+            "a",
+            "\\text{nicht definiert}"
+          ],
+          "tip": "Alles (ausser 0) hoch 0 ergibt 1."
+        },
+        {
+          "name": "Negativer Exponent",
+          "lhs": "a^{-n}",
+          "op": "=",
+          "rhs": "\\dfrac{1}{a^{n}}",
+          "distractors": [
+            "-a^{n}",
+            "\\dfrac{1}{a^{-n}}",
+            "-\\dfrac{1}{a^{n}}"
+          ],
+          "tip": "Minus im Exponenten heisst Kehrwert – nicht negativ!"
+        }
+      ]
+    },
+    {
+      "title": "Wurzeln",
+      "symbol": "\\surd",
+      "exercises": [
+        {
+          "name": "Wurzel als Potenz",
+          "lhs": "\\sqrt[n]{a}",
+          "op": "=",
+          "rhs": "a^{1/n}",
+          "distractors": [
+            "a^{n}",
+            "a^{-n}",
+            "\\dfrac{a}{n}"
+          ],
+          "tip": "Die n-te Wurzel ist «hoch 1/n»."
+        },
+        {
+          "name": "Wurzel aus Potenz",
+          "lhs": "\\sqrt[n]{a^{m}}",
+          "op": "=",
+          "rhs": "a^{m/n}",
+          "distractors": [
+            "a^{n/m}",
+            "a^{m-n}",
+            "a^{m\\cdot n}"
+          ],
+          "tip": "Exponent nach oben, Wurzelgrad nach unten."
+        },
+        {
+          "name": "Wurzeln multiplizieren",
+          "lhs": "\\sqrt{a} \\cdot  \\sqrt{b}",
+          "op": "=",
+          "rhs": "\\sqrt{a \\cdot  b}",
+          "distractors": [
+            "\\sqrt{a + b}",
+            "a \\cdot  b",
+            "2\\sqrt{ab}"
+          ],
+          "tip": "Gleicher Wurzelgrad: alles unter eine Wurzel."
+        },
+        {
+          "name": "Wurzeln dividieren",
+          "lhs": "\\dfrac{\\sqrt{a}}{\\sqrt{b}}",
+          "op": "=",
+          "rhs": "\\sqrt{\\dfrac{a}{b}}",
+          "distractors": [
+            "\\sqrt{a - b}",
+            "\\dfrac{a}{b}",
+            "\\dfrac{\\sqrt{a}}{b}"
+          ],
+          "tip": "Gleicher Wurzelgrad: alles unter eine Wurzel."
+        },
+        {
+          "name": "Wurzel einer Summe",
+          "lhs": "\\sqrt{a + b}",
+          "op": "=",
+          "rhs": "\\text{nicht vereinfachbar}",
+          "distractors": [
+            "\\sqrt{a} + \\sqrt{b}",
+            "a + b",
+            "\\sqrt{a} \\cdot  \\sqrt{b}"
+          ],
+          "tip": "Falle! Bei + und − darf man die Wurzel nicht aufteilen."
+        },
+        {
+          "name": "Wurzel aus Quadrat",
+          "lhs": "\\sqrt{a^{2}}",
+          "op": "=",
+          "rhs": "|a|",
+          "distractors": [
+            "a",
+            "-a",
+            "a^{2}"
+          ],
+          "tip": "Betrag, weil eine Quadratwurzel nie negativ ist."
+        },
+        {
+          "name": "Wurzel aus Wurzel",
+          "lhs": "\\sqrt[m]{\\sqrt[n]{a}}",
+          "op": "=",
+          "rhs": "\\sqrt[m\\cdot n]{a}",
+          "distractors": [
+            "\\sqrt[m+n]{a}",
+            "{\\sqrt[n]{a}}^{m}",
+            "a^{m/n}"
+          ],
+          "tip": "Wurzelgrade multiplizieren."
+        }
+      ]
+    },
+    {
+      "title": "Binome",
+      "symbol": "{( )}^{2}",
+      "exercises": [
+        {
+          "name": "1. Binom",
+          "lhs": "{(a + b)}^{2}",
+          "op": "=",
+          "rhs": "a^{2} + 2ab + b^{2}",
+          "distractors": [
+            "a^{2} + b^{2}",
+            "a^{2} + ab + b^{2}",
+            "a^{2} + 4ab + b^{2}"
+          ],
+          "tip": "Das Mittelglied 2ab nie vergessen."
+        },
+        {
+          "name": "2. Binom",
+          "lhs": "{(a - b)}^{2}",
+          "op": "=",
+          "rhs": "a^{2} - 2ab + b^{2}",
+          "distractors": [
+            "a^{2} - b^{2}",
+            "a^{2} - 2ab - b^{2}",
+            "a^{2} + 2ab - b^{2}"
+          ],
+          "tip": "Nur das Mittelglied ist negativ, b² bleibt positiv."
+        },
+        {
+          "name": "3. Binom",
+          "lhs": "(a + b)(a - b)",
+          "op": "=",
+          "rhs": "a^{2} - b^{2}",
+          "distractors": [
+            "a^{2} + b^{2}",
+            "{(a - b)}^{2}",
+            "a^{2} - 2ab - b^{2}"
+          ],
+          "tip": "Plus mal Minus: kein Mittelglied."
+        },
+        {
+          "name": "Binom hoch 3",
+          "lhs": "{(a + b)}^{3}",
+          "op": "=",
+          "rhs": "a^{3} + 3a^{2}b + 3ab^{2} + b^{3}",
+          "distractors": [
+            "a^{3} + b^{3}",
+            "a^{3} + 3ab + b^{3}",
+            "a^{3} + 2a^{2}b + 2ab^{2} + b^{3}"
+          ],
+          "tip": "Koeffizienten 1 3 3 1 aus dem Pascal-Dreieck."
+        },
+        {
+          "name": "Differenz hoch 3",
+          "lhs": "{(a - b)}^{3}",
+          "op": "=",
+          "rhs": "a^{3} - 3a^{2}b + 3ab^{2} - b^{3}",
+          "distractors": [
+            "a^{3} - b^{3}",
+            "a^{3} - 3a^{2}b - 3ab^{2} - b^{3}",
+            "a^{3} + 3a^{2}b - 3ab^{2} - b^{3}"
+          ],
+          "tip": "Vorzeichen wechseln ab: + − + −."
+        }
+      ]
+    },
+    {
+      "title": "Logarithmen",
+      "symbol": "\\log",
+      "exercises": [
+        {
+          "name": "Definition",
+          "lhs": "\\log_{b}(x) = y",
+          "op": "\\Leftrightarrow",
+          "rhs": "b^{y} = x",
+          "distractors": [
+            "y^{b} = x",
+            "x^{y} = b",
+            "b^{x} = y"
+          ],
+          "tip": "Der Logarithmus ist der gesuchte Exponent: b hoch wie viel gibt x?"
+        },
+        {
+          "name": "Produkt",
+          "lhs": "\\log(x \\cdot  y)",
+          "op": "=",
+          "rhs": "\\log(x) + \\log(y)",
+          "distractors": [
+            "\\log(x) \\cdot  \\log(y)",
+            "\\log(x + y)",
+            "\\log(x) - \\log(y)"
+          ],
+          "tip": "Mal wird Plus."
+        },
+        {
+          "name": "Quotient",
+          "lhs": "\\log(\\dfrac{x}{y})",
+          "op": "=",
+          "rhs": "\\log(x) - \\log(y)",
+          "distractors": [
+            "\\dfrac{\\log(x)}{\\log(y)}",
+            "\\log(x) + \\log(y)",
+            "\\log(x - y)"
+          ],
+          "tip": "Geteilt wird Minus."
+        },
+        {
+          "name": "Potenz",
+          "lhs": "\\log(x^{r})",
+          "op": "=",
+          "rhs": "r \\cdot  \\log(x)",
+          "distractors": [
+            "{(\\log(x))}^{r}",
+            "\\log(r \\cdot  x)",
+            "\\log(r) \\cdot  \\log(x)"
+          ],
+          "tip": "Der Exponent kommt als Faktor nach vorne."
+        },
+        {
+          "name": "Wurzel",
+          "lhs": "\\log(\\sqrt[n]{x})",
+          "op": "=",
+          "rhs": "\\dfrac{1}{n} \\cdot  \\log(x)",
+          "distractors": [
+            "\\sqrt[n]{\\log(x)}",
+            "n \\cdot  \\log(x)",
+            "\\log(x) - n"
+          ],
+          "tip": "Wurzel = hoch 1/n, also Faktor 1/n."
+        },
+        {
+          "name": "Log der Basis",
+          "lhs": "\\log_{b}(b)",
+          "op": "=",
+          "rhs": "1",
+          "distractors": [
+            "0",
+            "b",
+            "10"
+          ],
+          "tip": "b hoch 1 = b."
+        },
+        {
+          "name": "Log von 1",
+          "lhs": "\\log_{b}(1)",
+          "op": "=",
+          "rhs": "0",
+          "distractors": [
+            "1",
+            "b",
+            "\\text{nicht definiert}"
+          ],
+          "tip": "b hoch 0 = 1."
+        },
+        {
+          "name": "Basis hoch Log",
+          "lhs": "b^{\\log_{b}(x)}",
+          "op": "=",
+          "rhs": "x",
+          "distractors": [
+            "b \\cdot  x",
+            "\\log_{b}(x)",
+            "1"
+          ],
+          "tip": "Potenz und Logarithmus heben sich auf."
+        },
+        {
+          "name": "Basiswechsel",
+          "lhs": "\\log_{b}(x)",
+          "op": "=",
+          "rhs": "\\dfrac{\\log(x)}{\\log(b)}",
+          "distractors": [
+            "\\dfrac{\\log(b)}{\\log(x)}",
+            "\\log(x) - \\log(b)",
+            "\\log(\\dfrac{x}{b})"
+          ],
+          "tip": "Für den Taschenrechner: log x durch log b."
+        }
+      ]
+    },
+    {
+      "title": "Quadratische Gleichungen",
+      "symbol": "x_{1,2}",
+      "exercises": [
+        {
+          "name": "Lösungsformel",
+          "lhs": "x_{1,2}",
+          "op": "=",
+          "rhs": "\\dfrac{-b \\pm  \\sqrt{b^{2} - 4ac}}{2a}",
+          "distractors": [
+            "\\dfrac{b \\pm  \\sqrt{b^{2} - 4ac}}{2a}",
+            "\\dfrac{-b \\pm  \\sqrt{b^{2} + 4ac}}{2a}",
+            "\\dfrac{-b \\pm  \\sqrt{b^{2} - 4ac}}{a}"
+          ],
+          "tip": "Für ax² + bx + c = 0. Im Nenner steht 2a."
+        },
+        {
+          "name": "Diskriminante",
+          "lhs": "D",
+          "op": "=",
+          "rhs": "b^{2} - 4ac",
+          "distractors": [
+            "b^{2} + 4ac",
+            "\\sqrt{b^{2} - 4ac}",
+            "4ac - b^{2}"
+          ],
+          "tip": "Der Teil unter der Wurzel der Lösungsformel."
+        },
+        {
+          "name": "D grösser 0",
+          "lhs": "D > 0",
+          "op": "\\Rightarrow",
+          "rhs": "2\\;\\text{Lösungen}",
+          "distractors": [
+            "1\\;\\text{Lösung}",
+            "\\text{keine Lösung}",
+            "\\text{unendlich viele}"
+          ],
+          "tip": "Positive Wurzel: ± ergibt zwei Werte."
+        },
+        {
+          "name": "D gleich 0",
+          "lhs": "D = 0",
+          "op": "\\Rightarrow",
+          "rhs": "1\\;\\text{Lösung}",
+          "distractors": [
+            "2\\;\\text{Lösungen}",
+            "\\text{keine Lösung}",
+            "x = 0"
+          ],
+          "tip": "± 0 ergibt nur einen Wert."
+        },
+        {
+          "name": "D kleiner 0",
+          "lhs": "D < 0",
+          "op": "\\Rightarrow",
+          "rhs": "\\text{keine reelle Lösung}",
+          "distractors": [
+            "2\\;\\text{Lösungen}",
+            "1\\;\\text{Lösung}",
+            "x = 0"
+          ],
+          "tip": "Wurzel aus einer negativen Zahl geht in ℝ nicht."
+        },
+        {
+          "name": "Vieta: Summe",
+          "lhs": "x_{1} + x_{2}",
+          "op": "=",
+          "rhs": "-\\dfrac{b}{a}",
+          "distractors": [
+            "\\dfrac{b}{a}",
+            "\\dfrac{c}{a}",
+            "-\\dfrac{c}{a}"
+          ],
+          "tip": "Summe mit Minus, Produkt ohne."
+        },
+        {
+          "name": "Vieta: Produkt",
+          "lhs": "x_{1} \\cdot  x_{2}",
+          "op": "=",
+          "rhs": "\\dfrac{c}{a}",
+          "distractors": [
+            "-\\dfrac{c}{a}",
+            "\\dfrac{b}{a}",
+            "c"
+          ],
+          "tip": "Summe mit Minus, Produkt ohne."
+        },
+        {
+          "name": "Scheitelpunkt x-Wert",
+          "lhs": "x_{S}",
+          "op": "=",
+          "rhs": "-\\dfrac{b}{2a}",
+          "distractors": [
+            "\\dfrac{b}{2a}",
+            "-\\dfrac{b}{a}",
+            "-\\dfrac{2a}{b}"
+          ],
+          "tip": "Liegt genau zwischen den Nullstellen."
+        },
+        {
+          "name": "Scheitelform",
+          "lhs": "y = a{(x - u)}^{2} + v",
+          "op": "\\Rightarrow",
+          "rhs": "S(u | v)",
+          "distractors": [
+            "S(-u | v)",
+            "S(u | -v)",
+            "S(v | u)"
+          ],
+          "tip": "Vorzeichen in der Klammer umdrehen: (x − 3) heisst u = 3."
+        }
+      ]
+    },
+    {
+      "title": "Trigonometrie",
+      "symbol": "\\sin",
+      "exercises": [
+        {
+          "name": "Trigonometrischer Pythagoras",
+          "lhs": "\\sin ^{2}α + \\cos ^{2}α",
+          "op": "=",
+          "rhs": "1",
+          "distractors": [
+            "0",
+            "2",
+            "\\tan ^{2}α"
+          ],
+          "tip": "Gilt für jeden Winkel α."
+        },
+        {
+          "name": "Tangens aus sin und cos",
+          "lhs": "\\tan  α",
+          "op": "=",
+          "rhs": "\\dfrac{\\sin  α}{\\cos  α}",
+          "distractors": [
+            "\\dfrac{\\cos  α}{\\sin  α}",
+            "\\sin  α \\cdot  \\cos  α",
+            "\\sin  α - \\cos  α"
+          ],
+          "tip": "Tangens = Sinus durch Kosinus."
+        },
+        {
+          "name": "Sinus im rechtw. Dreieck",
+          "lhs": "\\sin  α",
+          "op": "=",
+          "rhs": "\\dfrac{\\text{Gegenkathete}}{\\text{Hypotenuse}}",
+          "distractors": [
+            "\\dfrac{\\text{Ankathete}}{\\text{Hypotenuse}}",
+            "\\dfrac{\\text{Gegenkathete}}{\\text{Ankathete}}",
+            "\\dfrac{\\text{Hypotenuse}}{\\text{Gegenkathete}}"
+          ],
+          "tip": "Merksatz «GAGA Hühnerhof AG»: sin = G/H, cos = A/H, tan = G/A."
+        },
+        {
+          "name": "Kosinus im rechtw. Dreieck",
+          "lhs": "\\cos  α",
+          "op": "=",
+          "rhs": "\\dfrac{\\text{Ankathete}}{\\text{Hypotenuse}}",
+          "distractors": [
+            "\\dfrac{\\text{Gegenkathete}}{\\text{Hypotenuse}}",
+            "\\dfrac{\\text{Ankathete}}{\\text{Gegenkathete}}",
+            "\\dfrac{\\text{Hypotenuse}}{\\text{Ankathete}}"
+          ],
+          "tip": "Merksatz «GAGA Hühnerhof AG»: sin = G/H, cos = A/H, tan = G/A."
+        },
+        {
+          "name": "Tangens im rechtw. Dreieck",
+          "lhs": "\\tan  α",
+          "op": "=",
+          "rhs": "\\dfrac{\\text{Gegenkathete}}{\\text{Ankathete}}",
+          "distractors": [
+            "\\dfrac{\\text{Ankathete}}{\\text{Gegenkathete}}",
+            "\\dfrac{\\text{Gegenkathete}}{\\text{Hypotenuse}}",
+            "\\dfrac{\\text{Ankathete}}{\\text{Hypotenuse}}"
+          ],
+          "tip": "Merksatz «GAGA Hühnerhof AG»: sin = G/H, cos = A/H, tan = G/A."
+        },
+        {
+          "name": "Sinussatz",
+          "lhs": "\\dfrac{a}{\\sin  α}",
+          "op": "=",
+          "rhs": "\\dfrac{b}{\\sin  β}",
+          "distractors": [
+            "\\dfrac{b}{\\cos  β}",
+            "\\dfrac{b}{\\sin  α}",
+            "b \\cdot  \\sin  β"
+          ],
+          "tip": "Jede Seite gehört zum gegenüberliegenden Winkel."
+        },
+        {
+          "name": "Kosinussatz",
+          "lhs": "c^{2}",
+          "op": "=",
+          "rhs": "a^{2} + b^{2} - 2ab \\cdot  \\cos  γ",
+          "distractors": [
+            "a^{2} + b^{2} + 2ab \\cdot  \\cos  γ",
+            "a^{2} + b^{2} - 2ab \\cdot  \\sin  γ",
+            "a^{2} + b^{2} - ab \\cdot  \\cos  γ"
+          ],
+          "tip": "Wie Pythagoras, minus 2ab · cos γ. γ liegt gegenüber von c."
+        },
+        {
+          "name": "Dreiecksfläche",
+          "lhs": "A",
+          "op": "=",
+          "rhs": "\\dfrac{1}{2} \\cdot  ab \\cdot  \\sin  γ",
+          "distractors": [
+            "\\dfrac{1}{2} \\cdot  ab \\cdot  \\cos  γ",
+            "ab \\cdot  \\sin  γ",
+            "\\dfrac{1}{2} \\cdot  ab"
+          ],
+          "tip": "γ ist der Winkel zwischen a und b."
+        },
+        {
+          "name": "Grad in Bogenmass",
+          "lhs": "x",
+          "op": "=",
+          "rhs": "\\dfrac{π}{180^\\circ } \\cdot  α",
+          "distractors": [
+            "\\dfrac{180^\\circ }{π} \\cdot  α",
+            "π \\cdot  α",
+            "\\dfrac{π}{360^\\circ } \\cdot  α"
+          ],
+          "tip": "180° entspricht π."
+        },
+        {
+          "name": "Komplementwinkel",
+          "lhs": "\\sin (90^\\circ  - α)",
+          "op": "=",
+          "rhs": "\\cos  α",
+          "distractors": [
+            "\\sin  α",
+            "-\\cos  α",
+            "-\\sin  α"
+          ],
+          "tip": "Bei 90° − α tauschen Sinus und Kosinus."
+        },
+        {
+          "name": "Supplementwinkel Sinus",
+          "lhs": "\\sin (180^\\circ  - α)",
+          "op": "=",
+          "rhs": "\\sin  α",
+          "distractors": [
+            "-\\sin  α",
+            "\\cos  α",
+            "-\\cos  α"
+          ],
+          "tip": "Sinus bleibt gleich (gleiche Höhe am Einheitskreis)."
+        },
+        {
+          "name": "Supplementwinkel Kosinus",
+          "lhs": "\\cos (180^\\circ  - α)",
+          "op": "=",
+          "rhs": "-\\cos  α",
+          "distractors": [
+            "\\cos  α",
+            "\\sin  α",
+            "-\\sin  α"
+          ],
+          "tip": "Kosinus wechselt das Vorzeichen."
+        }
+      ]
+    },
+    {
+      "title": "Folgen & Reihen",
+      "symbol": "\\sum",
+      "exercises": [
+        {
+          "name": "Arithmetische Folge",
+          "lhs": "a_{n}",
+          "op": "=",
+          "rhs": "a_{1} + (n - 1) \\cdot  d",
+          "distractors": [
+            "a_{1} + n \\cdot  d",
+            "a_{1} \\cdot  d^{n-1}",
+            "a_{1} + (n + 1) \\cdot  d"
+          ],
+          "tip": "Vom 1. bis zum n-ten Glied sind es n − 1 Schritte."
+        },
+        {
+          "name": "Arithmetische Reihe",
+          "lhs": "s_{n}",
+          "op": "=",
+          "rhs": "\\dfrac{n \\cdot  (a_{1} + a_{n})}{2}",
+          "distractors": [
+            "n \\cdot  (a_{1} + a_{n})",
+            "\\dfrac{(n - 1) \\cdot  (a_{1} + a_{n})}{2}",
+            "\\dfrac{a_{1} + a_{n}}{2}"
+          ],
+          "tip": "Anzahl mal Durchschnitt von erstem und letztem Glied."
+        },
+        {
+          "name": "Geometrische Folge",
+          "lhs": "a_{n}",
+          "op": "=",
+          "rhs": "a_{1} \\cdot  q^{n-1}",
+          "distractors": [
+            "a_{1} \\cdot  q^{n}",
+            "a_{1} + (n - 1) \\cdot  q",
+            "a_{1} \\cdot  q^{n+1}"
+          ],
+          "tip": "n − 1 Mal mit q multiplizieren."
+        },
+        {
+          "name": "Geometrische Reihe",
+          "lhs": "s_{n}",
+          "op": "=",
+          "rhs": "a_{1} \\cdot  \\dfrac{q^{n} - 1}{q - 1}",
+          "distractors": [
+            "a_{1} \\cdot  \\dfrac{q^{n-1} - 1}{q - 1}",
+            "a_{1} \\cdot  \\dfrac{q^{n} - 1}{q + 1}",
+            "\\dfrac{q^{n} - 1}{q - 1}"
+          ],
+          "tip": "Für q ≠ 1. Im Exponenten steht n, nicht n − 1."
+        },
+        {
+          "name": "Unendliche geom. Reihe",
+          "lhs": "s_{\\infty }",
+          "op": "=",
+          "rhs": "\\dfrac{a_{1}}{1 - q}",
+          "distractors": [
+            "\\dfrac{a_{1}}{q - 1}",
+            "\\dfrac{1}{1 - q}",
+            "a_{1} \\cdot  (1 - q)"
+          ],
+          "tip": "Nur für |q| < 1."
+        }
+      ]
+    },
+    {
+      "title": "Geraden & Kreis",
+      "symbol": "m",
+      "exercises": [
+        {
+          "name": "Steigung",
+          "lhs": "m",
+          "op": "=",
+          "rhs": "\\dfrac{y_{2} - y_{1}}{x_{2} - x_{1}}",
+          "distractors": [
+            "\\dfrac{x_{2} - x_{1}}{y_{2} - y_{1}}",
+            "y_{2} - y_{1}",
+            "\\dfrac{y_{2} + y_{1}}{x_{2} + x_{1}}"
+          ],
+          "tip": "Δy durch Δx – «hoch durch quer»."
+        },
+        {
+          "name": "Punkt-Steigungs-Form",
+          "lhs": "y",
+          "op": "=",
+          "rhs": "m(x - x_{1}) + y_{1}",
+          "distractors": [
+            "m(x + x_{1}) + y_{1}",
+            "mx + x_{1}",
+            "m(x - y_{1}) + x_{1}"
+          ],
+          "tip": "Gerade durch P(x₁ | y₁) mit Steigung m."
+        },
+        {
+          "name": "Abstand zweier Punkte",
+          "lhs": "d",
+          "op": "=",
+          "rhs": "\\sqrt{{(x_{2} - x_{1})}^{2} + {(y_{2} - y_{1})}^{2}}",
+          "distractors": [
+            "{(x_{2} - x_{1})}^{2} + {(y_{2} - y_{1})}^{2}",
+            "\\sqrt{(x_{2} - x_{1}) + (y_{2} - y_{1})}",
+            "(x_{2} - x_{1}) + (y_{2} - y_{1})"
+          ],
+          "tip": "Pythagoras im Koordinatensystem."
+        },
+        {
+          "name": "Mittelpunkt",
+          "lhs": "M",
+          "op": "=",
+          "rhs": "(\\dfrac{x_{1} + x_{2}}{2} | \\dfrac{y_{1} + y_{2}}{2})",
+          "distractors": [
+            "(\\dfrac{x_{2} - x_{1}}{2} | \\dfrac{y_{2} - y_{1}}{2})",
+            "(x_{1} + x_{2} | y_{1} + y_{2})",
+            "(\\dfrac{x_{1} + y_{1}}{2} | \\dfrac{x_{2} + y_{2}}{2})"
+          ],
+          "tip": "Durchschnitt der Koordinaten."
+        },
+        {
+          "name": "Senkrechte Geraden",
+          "lhs": "g \\perp  h",
+          "op": "\\Leftrightarrow",
+          "rhs": "m_{1} \\cdot  m_{2} = -1",
+          "distractors": [
+            "m_{1} \\cdot  m_{2} = 1",
+            "m_{1} = m_{2}",
+            "m_{1} + m_{2} = 0"
+          ],
+          "tip": "Negativer Kehrwert: m₂ = −1/m₁."
+        },
+        {
+          "name": "Parallele Geraden",
+          "lhs": "g \\parallel  h",
+          "op": "\\Leftrightarrow",
+          "rhs": "m_{1} = m_{2}",
+          "distractors": [
+            "m_{1} \\cdot  m_{2} = -1",
+            "m_{1} = -m_{2}",
+            "m_{1} \\cdot  m_{2} = 1"
+          ],
+          "tip": "Gleiche Steigung."
+        },
+        {
+          "name": "Kreisgleichung",
+          "lhs": "{(x - u)}^{2} + {(y - v)}^{2}",
+          "op": "=",
+          "rhs": "r^{2}",
+          "distractors": [
+            "r",
+            "2r",
+            "\\sqrt{r}"
+          ],
+          "tip": "Mittelpunkt M(u | v), Radius r."
+        }
+      ]
+    },
+    {
+      "title": "Vektoren",
+      "symbol": "\\vec{v}",
+      "exercises": [
+        {
+          "name": "Betrag",
+          "lhs": "|\\vec{a}|",
+          "op": "=",
+          "rhs": "\\sqrt{{a_{1}}^{2} + {a_{2}}^{2} + {a_{3}}^{2}}",
+          "distractors": [
+            "a_{1} + a_{2} + a_{3}",
+            "\\sqrt{a_{1} + a_{2} + a_{3}}",
+            "{a_{1}}^{2} + {a_{2}}^{2} + {a_{3}}^{2}"
+          ],
+          "tip": "Pythagoras in 3D."
+        },
+        {
+          "name": "Skalarprodukt",
+          "lhs": "\\vec{a} \\cdot  \\vec{b}",
+          "op": "=",
+          "rhs": "a_{1}b_{1} + a_{2}b_{2} + a_{3}b_{3}",
+          "distractors": [
+            "a_{1}b_{1} \\cdot  a_{2}b_{2} \\cdot  a_{3}b_{3}",
+            "a_{1}b_{2} + a_{2}b_{3} + a_{3}b_{1}",
+            "(a_{1} + b_{1}) + (a_{2} + b_{2}) + (a_{3} + b_{3})"
+          ],
+          "tip": "Komponentenweise multiplizieren, dann addieren. Ergebnis ist eine Zahl."
+        },
+        {
+          "name": "Winkel zwischen Vektoren",
+          "lhs": "\\cos  φ",
+          "op": "=",
+          "rhs": "\\dfrac{\\vec{a} \\cdot  \\vec{b}}{|\\vec{a}| \\cdot  |\\vec{b}|}",
+          "distractors": [
+            "\\dfrac{|\\vec{a}| \\cdot  |\\vec{b}|}{\\vec{a} \\cdot  \\vec{b}}",
+            "\\vec{a} \\cdot  \\vec{b}",
+            "\\dfrac{\\vec{a} \\cdot  \\vec{b}}{|\\vec{a}| + |\\vec{b}|}"
+          ],
+          "tip": "Skalarprodukt durch Produkt der Beträge."
+        },
+        {
+          "name": "Orthogonalität",
+          "lhs": "\\vec{a} \\perp  \\vec{b}",
+          "op": "\\Leftrightarrow",
+          "rhs": "\\vec{a} \\cdot  \\vec{b} = 0",
+          "distractors": [
+            "\\vec{a} \\cdot  \\vec{b} = 1",
+            "\\vec{a} = -\\vec{b}",
+            "|\\vec{a}| = |\\vec{b}|"
+          ],
+          "tip": "Skalarprodukt null heisst rechter Winkel."
+        },
+        {
+          "name": "Verbindungsvektor",
+          "lhs": "\\overrightarrow{AB}",
+          "op": "=",
+          "rhs": "\\vec{B} - \\vec{A}",
+          "distractors": [
+            "\\vec{A} - \\vec{B}",
+            "\\vec{A} + \\vec{B}",
+            "\\dfrac{\\vec{A} + \\vec{B}}{2}"
+          ],
+          "tip": "Spitze minus Fuss."
+        }
+      ]
+    }
+  ]
+}
